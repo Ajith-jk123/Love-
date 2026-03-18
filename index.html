@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You ❤️</title>
+  <style>
+    body {
+      background: pink;
+      text-align: center;
+      font-family: Arial;
+      margin-top: 100px;
+    }
+    h1 {
+      font-size: 35px;
+    }
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      margin: 10px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    #yes {
+      background: red;
+      color: white;
+    }
+    #no {
+      background: white;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Renuka, will you be my Valentine? ❤️</h1>
+
+<button id="yes" onclick="yesClick()">YES 💖</button>
+<button id="no" onmouseover="move()">NO 😜</button>
+
+<script>
+function yesClick() {
+  alert("I love you so much ❤️😍");
+}
+
+function move() {
+  let btn = document.getElementById("no");
+  btn.style.position = "absolute";
+  btn.style.left = Math.random() * 300 + "px";
+  btn.style.top = Math.random() * 300 + "px";
+}
+</script>
+
+</body>
+</html>
